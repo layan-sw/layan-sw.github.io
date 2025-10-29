@@ -464,11 +464,11 @@ header {
 .section-default > .scroll-to {
   position: absolute;
   left: 50%;
-  bottom: 3%;
+  bottom: 5%;
 }
 
 .scroll-to__last > * > svg {
-    transform: rotate(180deg);
+  transform: rotate(180deg);
 }
 
 @keyframes bounce {
@@ -498,7 +498,7 @@ header {
   display: flex;
   gap: calc(var(--gap) * 3);
   bottom: calc(var(--icons-scale) * 4rem);
-  right: -3rem;
+  right: -1rem;
   transform: rotate(90deg);
   scale: var(--icons-scale);
   filter: drop-shadow(0 0 0.5rem var(--grey));
