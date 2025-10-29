@@ -463,6 +463,7 @@ header {
 
 .section-default > .scroll-to {
   position: absolute;
+  align-self: end;
   left: 50%;
   bottom: 5%;
 }
